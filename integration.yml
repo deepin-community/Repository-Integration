@@ -1,15 +1,9 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
-milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+message: 'Auto integrate from topic: golang-1.27 by @UTsweetyfish to V23-Beta3'
+milestone: V23-Beta3
+repos:
+    - repo: deepin-community/golang-1.27
+      tagsha: 0ced0ef9f88a4bf6fb6affc7fe356f2191f02256
+    - repo: deepin-community/golang-1.24
+      tagsha: 7f7611d186092f9bb1aa6cc1d4ecc87d3285f07d
+    - repo: deepin-community/golang-1.26
+      tagsha: a2c2ba8feeb439b1d61ab10754fe8398a715007a
