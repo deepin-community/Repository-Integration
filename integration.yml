@@ -6,4 +6,4 @@ repos:
     - repo: deepin-community/golang-1.24
       tagsha: 7f7611d186092f9bb1aa6cc1d4ecc87d3285f07d
     - repo: deepin-community/golang-1.26
-      tagsha: a2c2ba8feeb439b1d61ab10754fe8398a715007a
+      tagsha: bd57388b5cfdd49a13cf327c3ed2404b0525fe12
