@@ -1,15 +1,15 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
-milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+message: 'Auto integrate from topic: qt-20261203 by @Zeno-sole to V23-Beta3'
+milestone: V23-Beta3
+repos:
+    - repo: deepin-community/qt6-base
+      tagsha: b8f99d26453bb6d2ea6496335c79b41a0e5a3a2b
+    - repo: deepin-community/qt6-connectivity
+      tagsha: 7ca20509da04fd3daab6fb251733476dd50abbed
+    - repo: deepin-community/qt6-5compat
+      tagsha: c89309ff951da196e040f7ccd037fd17969a32dd
+    - repo: deepin-community/qt6-declarative
+      tagsha: 36bdfd4e6b4503178cf6a90cb6ec1ad174697230
+    - repo: deepin-community/qt6-svg
+      tagsha: 65a928661c2a8e1a9aa22407d3675293ce887ac5
+    - repo: deepin-community/qt6-websockets
+      tagsha: 9b26ecd108a136ca7e0753f6ba804e98ab840d7d
