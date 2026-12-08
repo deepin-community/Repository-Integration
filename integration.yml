@@ -1,15 +1,73 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
-milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+message: 'Auto integrate from topic: qt6-sysdev-20261808 by @Zeno-sole to V23-Beta3'
+milestone: V23-Beta3
+repos:
+    - repo: deepin-community/qt6-3d
+      tagsha: cf9445c215f70703824bc1a65e6d9b0578a69427
+    - repo: deepin-community/qt6-5compat
+      tagsha: d445659a11f222707a7f8b50c9e8b4a661445a0c
+    - repo: deepin-community/qt6-base
+      tagsha: 4494478bbe6eaa64b8df9cd43ded948c9477cb18
+    - repo: deepin-community/qt6-charts
+      tagsha: c19be7c3dc38a5d17c77d2db119fede0a0eff976
+    - repo: deepin-community/qt6-connectivity
+      tagsha: 51adba8554dfe5094133fb21be0d8f2481dca313
+    - repo: deepin-community/qt6-datavis3d
+      tagsha: 8b35892a9494488f4aae50d17f6f71ad93ccb50d
+    - repo: deepin-community/qt6-declarative
+      tagsha: 2af43f3c5c1d9d6369bd88bed23b3b4379426e2c
+    - repo: deepin-community/qt6-graphs
+      tagsha: a4eacaa9b3c1b767de3ce08c94776bc052e2aaaa
+    - repo: deepin-community/qt6-grpc
+      tagsha: d5885cd4c7cd80c6602670f58932a48657741e65
+    - repo: deepin-community/qt6-httpserver
+      tagsha: 1dca0eacd0f10141968d665c58f29686b9ff3448
+    - repo: deepin-community/qt6-imageformats
+      tagsha: 520ef45979c3b22ab65ebb5207860b90277ff3b3
+    - repo: deepin-community/qt6-languageserver
+      tagsha: 20dc6b0f92773d12ef5497672ad5b5b0fb422bf6
+    - repo: deepin-community/qt6-location
+      tagsha: 9e6b7dd40c8d0e54e6b28d912dfb6a6c2abae041
+    - repo: deepin-community/qt6-lottie
+      tagsha: ed2c83719065a3cb33a3f1cb837b8d2bae39c8a1
+    - repo: deepin-community/qt6-multimedia
+      tagsha: 8fdbeff9148039f10482476b7ee78bbe3b991e75
+    - repo: deepin-community/qt6-networkauth
+      tagsha: 1bfce4380396f8ddc702210903a592b21e894cef
+    - repo: deepin-community/qt6-positioning
+      tagsha: 2c8d03764b513cc2fbf50cea86341f572ae4e2a9
+    - repo: deepin-community/qt6-quick3d
+      tagsha: b14fdf857683fd1d43fb7ba9141fff7e376c4e17
+    - repo: deepin-community/qt6-quick3dphysics
+      tagsha: fb47e256ef463f5cd0f1d8aa561c119dbfd143ca
+    - repo: deepin-community/qt6-quicktimeline
+      tagsha: 282448c43a9628932baf27d9dd37e625e300ba8a
+    - repo: deepin-community/qt6-remoteobjects
+      tagsha: 0bf1246e53d8ff20877a70a93ef41fc9b1a76a5f
+    - repo: deepin-community/qt6-scxml
+      tagsha: 384b345e15fd0b63e1493fe98556b1930d5200ed
+    - repo: deepin-community/qt6-sensors
+      tagsha: a5e3eb03ee7ecad8f1af41c88e345ca83d54b79e
+    - repo: deepin-community/qt6-serialbus
+      tagsha: b862df9b5147558e9d36ca2fa2f634ed59a73f23
+    - repo: deepin-community/qt6-serialport
+      tagsha: da8c6d521aeba9c0550a3a414c1e976d09084a9c
+    - repo: deepin-community/qt6-shadertools
+      tagsha: 4811c93580b89a7944f2f97df4c51796b4eba964
+    - repo: deepin-community/qt6-speech
+      tagsha: 024a3fdfdedbcd4fc3d0ef178c46f3c06040d60a
+    - repo: deepin-community/qt6-svg
+      tagsha: 812c226888840b818822c48526dea4e07c32cf44
+    - repo: deepin-community/qt6-tools
+      tagsha: 1aa1c93a940a014a7f555a219bf370752dd32086
+    - repo: deepin-community/qt6-translations
+      tagsha: acb3bade365be467a9e8430ee12558b829704a23
+    - repo: deepin-community/qt6-virtualkeyboard
+      tagsha: 4182795e221c52198f06c193b49c5e8fe2c2acc2
+    - repo: deepin-community/qt6-wayland
+      tagsha: 0dce923f239e4af68bacdc2bbe54219cfc075bfd
+    - repo: deepin-community/qt6-webchannel
+      tagsha: 35900d3eaf563e54308c6699ff0965947cc378b4
+    - repo: deepin-community/qt6-websockets
+      tagsha: a155b142426b9c1754d01cf2ef50bce430c176a5
+    - repo: deepin-community/qt6-webview
+      tagsha: efbac6010c4287d33b9370849d72988b5e609ffd
