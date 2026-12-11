@@ -1,15 +1,8 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
+message: >-
+  feat: update libxml-libxml-perl to 2.0207+dfsg+really+2.0134-5+deb13u1 by
+  deepin-community-bot[bot]@deepin-community/libxml-libxml-perl
 milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+repos:
+  - repo: deepin-community/libxml-libxml-perl
+    tagsha: 6d948699b3783a30a67693ba90d317b214f98d6d
+timestamp: 1796959346296
