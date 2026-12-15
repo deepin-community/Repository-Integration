@@ -1,15 +1,153 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
-milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+message: 'Auto integrate from topic: qt6-build-20261215 by @Zeno-sole to V23-Beta3'
+milestone: V23-Beta3
+repos:
+    - repo: deepin-community/mlt
+      tagsha: 72b1bf17b7c2d94cd50734bf4b47991dbeb86bb4
+    - repo: deepin-community/pyqt6
+      tagsha: fbe24eff0e36766aa9ee5a12ecc40e5f1d34bf2a
+    - repo: deepin-community/libqtxdg
+      tagsha: f540561981b4883483ce6de88cc68038a05c22c5
+    - repo: deepin-community/qscintilla2
+      tagsha: 388f8e329744054bd57b7151f84c2a1e1d03be58
+    - repo: deepin-community/qca2
+      tagsha: 6627a5e8fa8f5f997b38a94d77b1319dce2c2287
+    - repo: deepin-community/qcoro
+      tagsha: 2c4f6ff0f7acda86e422725c4a4383110c40707b
+    - repo: deepin-community/kf6-kdeclarative
+      tagsha: be88a13ca1e561200f9f38beff7e5247d5c342e4
+    - repo: deepin-community/kf6-ki18n
+      tagsha: ed861b50ddd3faed6fd0eaeea0ef15eda8234277
+    - repo: deepin-community/kf6-syntax-highlighting
+      tagsha: 793bc3d3ba4a4fc6a1f6b8ef245d304423b05414
+    - repo: deepin-community/layer-shell-qt
+      tagsha: 7c8e6ed57d5835fad7c588bf0c993315eedcdf9c
+    - repo: deepin-community/libkscreen
+      tagsha: c3f2d64034ab8310d067e6779ba8b56765918985
+    - repo: deepin-community/libplasma
+      tagsha: 27a2ff03419d841d17d9975d5ef592c4d20c14db
+    - repo: deepin-community/plasma-activities
+      tagsha: 4913c0bebf0128d365100c12fa3d43d179c66ff9
+    - repo: deepin-community/audacious
+      tagsha: 6f173583ee7dc2890d92c951f17bafa8cc01fddd
+    - repo: deepin-community/bluez-qt
+      tagsha: c8ed8f0d2ab29da011c1f2e850cd7c6b5b2b4683
+    - repo: deepin-community/gpgme1.0
+      tagsha: 3dfe7a8860738e583e85aee774d62d54d8195b85
+    - repo: deepin-community/kf6-kbookmarks
+      tagsha: 2a87d1b5ccf25d5a3cff27d4125fc5eaec7379f8
+    - repo: deepin-community/kf6-kcoreaddons
+      tagsha: 73ca934459e4b8834994278636bec12bef94ceaf
+    - repo: deepin-community/kf6-kdecoration
+      tagsha: bac3a79e62fce5e252a6dd23e2d825d5b40521f1
+    - repo: deepin-community/kf6-kdoctools
+      tagsha: 4eacd71637a72a19db8a20f510b17db8ab955ecd
+    - repo: deepin-community/kf6-kguiaddons
+      tagsha: 7c80b7f7e1c630f5484fe42832b0cf01d1fa7039
+    - repo: deepin-community/kf6-kitemmodels
+      tagsha: 4d4e943ff7afceb93e267a280cda6b2ceb1f077e
+    - repo: deepin-community/kf6-knotifications
+      tagsha: 75eb4294ccb7b0a8e9c86a8ee959595b9b83ca67
+    - repo: deepin-community/kf6-kpackage
+      tagsha: cfa1ceebae6560cf68ef6fcaddc48e8a2aa48950
+    - repo: deepin-community/kf6-solid
+      tagsha: 6778031e264eb38ab338e4c12c0f92adb7a43bab
+    - repo: deepin-community/libkdcraw
+      tagsha: 0fa6b2320352a9197cbf892b440368884c0dba71
+    - repo: deepin-community/libqaccessibilityclient
+      tagsha: 18209e9f6b3843798307fefd498944e70814aff3
+    - repo: deepin-community/lightdm
+      tagsha: ebb497dcf9d967ff693b9ad156200a19c3484931
+    - repo: deepin-community/networkmanager-qt6
+      tagsha: 0c12a159ebdead06cac328ccd467b1c4595703b7
+    - repo: deepin-community/packagekit-qt
+      tagsha: f03ad85ada9b0996bf2fb55a538a024912e8c48c
+    - repo: deepin-community/polkit-qt-1
+      tagsha: e1a00bdfcd23566a5222f54968e7ba65dc8d05da
+    - repo: deepin-community/poppler
+      tagsha: d55004c3cd4b075cd0c3a86a313d9f5cc930b643
+    - repo: deepin-community/qcustomplot
+      tagsha: a48c6166cc76ea1d3f89a0725a0b8935d08027e6
+    - repo: deepin-community/appstream
+      tagsha: 1c827c3ca7ddf7255edece0f7c18332255847dcc
+    - repo: deepin-community/fcitx-qt5
+      tagsha: 912cb360c3a6067a2c4fa8eb6a2937704b613cd8
+    - repo: deepin-community/gst-plugins-good1.0
+      tagsha: f9c53d4aff2f147d7faf8f97a9978488ca3482df
+    - repo: deepin-community/kernelshark
+      tagsha: 7b5495f3827d00be13642edfd46bdb1a81a7a291
+    - repo: deepin-community/kf6-attica
+      tagsha: db2b37ec9f03bd322218b9161f12e10eeedd2db0
+    - repo: deepin-community/kf6-breeze-icons
+      tagsha: 075f4f656d285fa5994352f05f435448064db363
+    - repo: deepin-community/kf6-karchive
+      tagsha: 151dc97ac6cf51d29df6d0d32b50bc9c946d7447
+    - repo: deepin-community/kf6-kauth
+      tagsha: 86faf49aa8fc677e6d1e286627c198ac4df0bbcb
+    - repo: deepin-community/kf6-kcodecs
+      tagsha: 4462dbc8fa47e728f2e1de313c41d48eea7f4ce2
+    - repo: deepin-community/kf6-kcolorscheme
+      tagsha: be18372ee6d00cf21d02d1e512940548d5e1af93
+    - repo: deepin-community/kf6-kcompletion
+      tagsha: f7c9976263bf236d78de1ffc62f86318c1083f2f
+    - repo: deepin-community/kf6-kcrash
+      tagsha: 02acdff089ba0682f50281dc823c213e9ae2ae33
+    - repo: deepin-community/kf6-kidletime
+      tagsha: 224d8bf5b1e4085f2bed139acee2a3fee188aae9
+    - repo: deepin-community/kf6-kitemviews
+      tagsha: fedc1a247f821bb8abcf59ab0e3869344801439a
+    - repo: deepin-community/kf6-kparts
+      tagsha: 935975b95a38e622b97bc10d2147a360fb0b6c85
+    - repo: deepin-community/kf6-krunner
+      tagsha: 237205b9e9eddea8ec7c2f88c4e9ccdf39e23604
+    - repo: deepin-community/kf6-kservice
+      tagsha: 4cd1a33f6acf6c45eadffc10d47d3ccd02c6c5ba
+    - repo: deepin-community/kf6-kwidgetsaddons
+      tagsha: f880699ee6e6839ecd2d0e37e71bd7bd5b15760d
+    - repo: deepin-community/kf6-syndication
+      tagsha: 7b53c0e5c357cfdced5d022321f3d6aa15eb2b6f
+    - repo: deepin-community/kscreenlocker
+      tagsha: e8b6746e2b3b37b50a001fe52f62cf1b7fc453a1
+    - repo: deepin-community/networkmanager-qt
+      tagsha: ec12f58adf500ae2bffb90ef313c7525b3522a14
+    - repo: deepin-community/obs-studio
+      tagsha: 5dd421e886dc8d9cb1a0af34d39d1c697b9ca28b
+    - repo: deepin-community/qtcreator
+      tagsha: f12b7a6c682ec4ab2839617190a5e48cf7c29a1a
+    - repo: deepin-community/waylib
+      tagsha: 8d352eb02694a5b49caa86f15bc20147a2c9f1c5
+    - repo: deepin-community/audacious-plugins
+      tagsha: e5f6e3cb06f3c4d81680c8e305bf9ebce80845d2
+    - repo: deepin-community/cppcheck
+      tagsha: 213a49084be47c462ac42ed8991a119f5307d547
+    - repo: deepin-community/deskflow
+      tagsha: 55aa79a4544f68df14bd30e0fe3d7fcf4b6e6e0b
+    - repo: deepin-community/distro-rack
+      tagsha: 7306ff2c8d4d634c8deb876a482daee1afda6756
+    - repo: deepin-community/fcitx5
+      tagsha: 8b44528eb4b876e6fc7dc55a24fc3d36a98322bf
+    - repo: deepin-community/kf6-kded
+      tagsha: 8b0cc9a10f58933d1a16aa64bbcfd2defda2260f
+    - repo: deepin-community/kf6-kimageformats
+      tagsha: 46920478c706af0bf7dfa6a59035c154a2dccaa5
+    - repo: deepin-community/libcamera
+      tagsha: ac530318f65f54b1cf92e0800ecbc3e88a6a8adc
+    - repo: deepin-community/lxqt-build-tools
+      tagsha: 4090d451b4942c2f89d694f3e79abc1ad27c2ba6
+    - repo: deepin-community/pineapple-pictures
+      tagsha: b73ebe3dc187a78a69e1570aceb064b03c1cdee5
+    - repo: deepin-community/pinentry
+      tagsha: 2d8aadef98d27bc3fcbd0c0e154bfea1c4157ba0
+    - repo: deepin-community/pyqt6-sip
+      tagsha: 4e1b761bf2b7df906459f70d24b1fbeb7c9d3bcc
+    - repo: deepin-community/qjackctl
+      tagsha: a396183ecd0ba4542a178080a98f2f1b40d5c237
+    - repo: deepin-community/qtermwidget
+      tagsha: fb4cf25e9cbfe38b76ed1adbd28ee96efd01cbe7
+    - repo: deepin-community/qucs-s
+      tagsha: 53326557daedb6e4cffe61036d47952534bceed9
+    - repo: deepin-community/qwlroots
+      tagsha: b98922457a238d8dd9b550be1d82613945ce771f
+    - repo: deepin-community/virtualbox
+      tagsha: e3f593f9d5884b6212932cfdb5ae41a0bf095efb
+    - repo: deepin-community/wireshark
+      tagsha: 7f599251f215aae7907126dfe0651978c0245b93
