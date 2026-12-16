@@ -1,15 +1,9 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
+message: >-
+  Do not set ownership in debian/rules so we can work without fakeroot, Thanks
+  Guillem Jover for patch and for pointing out that setuid for ksu will still
+  work by UTsweetyfish@deepin-community/krb5
 milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+repos:
+  - repo: deepin-community/krb5
+    tagsha: b7ee249655d657e982986bdb0617d0cd1a7d7cc3
+timestamp: 1797399005560
