@@ -1,15 +1,35 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
-milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+message: 'Auto integrate from topic: sysdev-20261217 by @Zeno-sole to V23-Beta3'
+milestone: V23-Beta3
+repos:
+    - repo: deepin-community/bzip2
+      tagsha: 33ad0ff09dd6455304aaf6f01b01e72c9b1cbc9c
+    - repo: deepin-community/libtomcrypt
+      tagsha: 8a11e1c59fed900313eff5c8a69ab4c535706507
+    - repo: deepin-community/gst-plugins-base1.0
+      tagsha: d82d391b75c5d225e4340c98aa095ad02a40ade2
+    - repo: deepin-community/krb5
+      tagsha: a59b50d3d30f7598bf40e39cf6067229a5fb8077
+    - repo: deepin-community/dbus
+      tagsha: fab16e29208ff1b74003e3c248b0016c520c6479
+    - repo: deepin-community/gst-plugins-bad1.0
+      tagsha: 922ddb3c898798227b022c970c2886c9856b4d41
+    - repo: deepin-community/gst-plugins-good1.0
+      tagsha: 598f7a1c11b8c68e932a67e8a074c99165a91000
+    - repo: deepin-community/shadow
+      tagsha: a2380f3193cd9ab28155e8370fa072ff0489b032
+    - repo: deepin-community/glibc
+      tagsha: 2690f3062018ad8d1676d76803280884aefef9ce
+    - repo: deepin-community/alsa-lib
+      tagsha: a4be9e04568d19796d74f3019f639998f46927dc
+    - repo: deepin-community/libmediainfo
+      tagsha: cb6973ee5cdb0457563462f93785bb0b230947b5
+    - repo: deepin-community/libtimedate-perl
+      tagsha: e5a6ef44812d53b0616d1a1abc9f1eb4bf6a10b7
+    - repo: deepin-community/sqlite3
+      tagsha: b3ea6d1ee4e0e5c9e14eefc9a59524b459c7d3fb
+    - repo: deepin-community/rsyslog
+      tagsha: 0735e0ebdc4406d5307a4b81244995412b0b4709
+    - repo: deepin-community/unbound
+      tagsha: accd848c8242d1fccbf3e3ed11dec4099686abaf
+    - repo: deepin-community/openssl
+      tagsha: 98c6dfc2b0853a563f04e3a8a89b0daed2548233
