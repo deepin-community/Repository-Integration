@@ -1,15 +1,53 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
-milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+message: 'Auto integrate from topic: llama-cpp by @YukariChiba to V23-Beta3'
+milestone: V23-Beta3
+repos:
+    - repo: deepin-community/rocm-llvm
+      tagsha: 5e71a5072cdc7f437e1ce003190583e46373b551
+    - repo: deepin-community/rocblas
+      tagsha: 165c6f812d89b295facf30a5b353af901498e084
+    - repo: deepin-community/sphinx-needs
+      tagsha: c07bddd450c88f2c6e86f192213cd131ddc64024
+    - repo: deepin-community/ggml
+      tagsha: 617c40dfde875b5004d90871fcd3b85b9e9631c4
+    - repo: deepin-community/rocm-hipamd
+      tagsha: 2031a5f7fcd276e57050f97054dd2beadf648ea0
+    - repo: deepin-community/roctracer
+      tagsha: ccd8ec73841157f73a22c29b7f45d39e756b5dc2
+    - repo: deepin-community/doxysphinx
+      tagsha: 490891bd187c20ea52705e0088d2a3d10f77f07e
+    - repo: deepin-community/sphinx-book-theme
+      tagsha: 4897c8b7e1a7b4c2c76cccca6257c19a5fce0899
+    - repo: deepin-community/sphinx-external-toc
+      tagsha: c8e67e20c67d735115a10b9bc99d4d168a4debae
+    - repo: deepin-community/rocminfo
+      tagsha: 157554bb0fde193dbca97bf2d5cc3693ef9ab858
+    - repo: deepin-community/rocr-runtime
+      tagsha: d652a3915a3dc857b14a49b891e66d95e8660cfd
+    - repo: deepin-community/rocm-docs-core
+      tagsha: ce2ce1444b5a2280c010404e4165acc36e9d65fe
+    - repo: deepin-community/mpire
+      tagsha: 06f31382cb7b69f3361ab2e26351a2ab489e654b
+    - repo: deepin-community/myst-nb
+      tagsha: dafa2b6b0b90ced0d9f3a25faf3cacc0d63e5071
+    - repo: deepin-community/sphinx-data-viewer
+      tagsha: 897cb511fb3c09a3d58b7c11bbd4c260b3aca265
+    - repo: deepin-community/sphinx-tabs
+      tagsha: 174aac84b718db519bf6cde42762e8b8bbbc314a
+    - repo: deepin-community/rocm-cmake
+      tagsha: 3fd3dc750a131e67cc6a2ea39acab3b39b0bc384
+    - repo: deepin-community/hipblas-common
+      tagsha: 3f577b32f840bbca138f1ccfc6991016680620c1
+    - repo: deepin-community/llama.cpp
+      tagsha: 7905d7b112d2cf3e11debe86e6213413bac4539b
+    - repo: deepin-community/hipblas
+      tagsha: fc4bb51dbe691b8ee87be7533207d1cdce15bd59
+    - repo: deepin-community/matplotlib
+      tagsha: 33ba8ec01bb49299ccfbeaddaeff99a49ddaa486
+    - repo: deepin-community/roman-numerals
+      tagsha: 86bb5404c3c675b01348c10ca90745c5a16d6db6
+    - repo: deepin-community/pkg-rocm-tools
+      tagsha: cf4d55299a6dd039e0f2e8f16fadbc260c660de5
+    - repo: deepin-community/ggml
+      tagsha: e45ecada73973fd9c42894e99c7e17bc9a939180
+    - repo: deepin-community/llama.cpp
+      tagsha: 4e52bab520ed31e790af3a2b8da78583508dc328
