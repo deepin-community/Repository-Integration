@@ -2,34 +2,40 @@ message: 'Auto integrate from topic: sysdev-20261217 by @Zeno-sole to V23-Beta3'
 milestone: V23-Beta3
 repos:
     - repo: deepin-community/bzip2
-      tagsha: 33ad0ff09dd6455304aaf6f01b01e72c9b1cbc9c
+      tagsha: 5da697c9f62b41525c7e93a105abe968ae0e01c4
     - repo: deepin-community/libtomcrypt
-      tagsha: 8a11e1c59fed900313eff5c8a69ab4c535706507
+      tagsha: f9e92dab1478cfbf8ea992825076ae07103472f9
     - repo: deepin-community/gst-plugins-base1.0
-      tagsha: d82d391b75c5d225e4340c98aa095ad02a40ade2
+      tagsha: a1dccfce139021ee36c68f9310cc1d68a9cd54fd
     - repo: deepin-community/krb5
-      tagsha: a59b50d3d30f7598bf40e39cf6067229a5fb8077
+      tagsha: 737aa720d6f91012430536941827721bf667586c
     - repo: deepin-community/dbus
-      tagsha: fab16e29208ff1b74003e3c248b0016c520c6479
+      tagsha: 39bbd5aae23edd0153722427b1940d5918c92364
     - repo: deepin-community/gst-plugins-bad1.0
-      tagsha: 922ddb3c898798227b022c970c2886c9856b4d41
+      tagsha: 0c08c41f750fa627de951c5a1b7e9946b124f169
     - repo: deepin-community/gst-plugins-good1.0
-      tagsha: 598f7a1c11b8c68e932a67e8a074c99165a91000
+      tagsha: 0cc043f364402d82eabea1f1e0166248dbe56b77
     - repo: deepin-community/shadow
-      tagsha: a2380f3193cd9ab28155e8370fa072ff0489b032
+      tagsha: 737c75b706956cb4748bb3236b92c8ef4e34df0b
     - repo: deepin-community/glibc
       tagsha: 2690f3062018ad8d1676d76803280884aefef9ce
     - repo: deepin-community/alsa-lib
-      tagsha: a4be9e04568d19796d74f3019f639998f46927dc
+      tagsha: 4d7fc5587438ad2b496847f3c4b33aca690f37d6
     - repo: deepin-community/libmediainfo
-      tagsha: cb6973ee5cdb0457563462f93785bb0b230947b5
+      tagsha: 6c013d673b39aca775b26a102642716030ef0bce
     - repo: deepin-community/libtimedate-perl
-      tagsha: e5a6ef44812d53b0616d1a1abc9f1eb4bf6a10b7
+      tagsha: 9eb6f15a180ab5b36a91860d77804ba959e2ca89
     - repo: deepin-community/sqlite3
-      tagsha: b3ea6d1ee4e0e5c9e14eefc9a59524b459c7d3fb
+      tagsha: b64bab02ca8432459e7a775bb850315870e16ecc
     - repo: deepin-community/rsyslog
-      tagsha: 0735e0ebdc4406d5307a4b81244995412b0b4709
+      tagsha: 921d04985003f527eed89e42426a376cf65e83a9
     - repo: deepin-community/unbound
-      tagsha: accd848c8242d1fccbf3e3ed11dec4099686abaf
+      tagsha: d9db14351c59878dbb79cfa487cacef673fb1d58
     - repo: deepin-community/openssl
-      tagsha: 98c6dfc2b0853a563f04e3a8a89b0daed2548233
+      tagsha: c948f03b7c213c20cd215e5c96221fbd4299e4ab
+    - repo: deepin-community/strongswan
+      tagsha: cc99c5caf360b51856c73b9c2ebeaa4ac548dd5b
+    - repo: deepin-community/mongo-c-driver
+      tagsha: 83b29ae8268a27624affcf18275d1ee62094597c
+    - repo: deepin-community/sqlite3
+      tagsha: 65284ad9d41b2ad5e6b44091fc1827e7c91b91f7
