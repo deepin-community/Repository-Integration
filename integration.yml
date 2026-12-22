@@ -1,15 +1,8 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
+message: >-
+  Adapt to libgit2 1.7 and libssh2-sys 0.3 by
+  UTsweetyfish@deepin-community/rust-libgit2-sys
 milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+repos:
+  - repo: deepin-community/rust-libgit2-sys
+    tagsha: 2b9e937d5fdbf82c32770f3ff5296c12cf5d3c4c
+timestamp: 1797929156849
