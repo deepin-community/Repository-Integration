@@ -1,15 +1,23 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
-milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+message: 'Auto integrate from topic: sysdev-20261222 by @Zeno-sole to V23-Beta3'
+milestone: V23-Beta3
+repos:
+    - repo: deepin-community/wpa
+      tagsha: 193ba73c7dafd45e84ab9c451f405c68b93b871f
+    - repo: deepin-community/openvpn
+      tagsha: 246b698c2f0c26ba0d85100fcc86318d71eb3704
+    - repo: deepin-community/netpbm-free
+      tagsha: 9a9e4f1e04c6223a935acd8efe884d8501a018c2
+    - repo: deepin-community/gstreamer1.0
+      tagsha: 96675f3851114eac9a7ecf4e9df62c60b2fffd39
+    - repo: deepin-community/game-music-emu
+      tagsha: 2b0648b58c066240cb035420f6ba0df78f5b6626
+    - repo: deepin-community/gst-plugins-good1.0
+      tagsha: 3f1323c7f87c0a266bd7d19907527f4af26ee712
+    - repo: deepin-community/expat
+      tagsha: a5e3cf780707bbdbe678d09d779febfd9c28d97a
+    - repo: deepin-community/talloc
+      tagsha: cbbbae39e95827f31f3aac4f9a44b8860c578181
+    - repo: deepin-community/cryptsetup
+      tagsha: f08c1024cbe87c46c1c82377169eb6daa3dfccbb
+    - repo: deepin-community/glibc
+      tagsha: e6b250fe86e54c32c13c9183fff237c9712871d4
