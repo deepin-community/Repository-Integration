@@ -2,18 +2,20 @@ message: 'Auto integrate from topic: sysdev-20261224 by @Zeno-sole to V23-Beta3'
 milestone: V23-Beta3
 repos:
     - repo: deepin-community/sqlite3
-      tagsha: bb6618d62d04491df228cc46bed73134af19aa5c
+      tagsha: 1c6d7c3f1627e41ec4e116db696afd04b4948b06
     - repo: deepin-community/libarchive
-      tagsha: ab2100046239de2bcfb5420b04e364f3c4387209
+      tagsha: 9bda457c4b36e7e492ef65b5ed9cd9c3bcf488f4
     - repo: deepin-community/libnet-ssleay-perl
-      tagsha: c39fb2088faa6a51f4962f13a3ea898277dca7e5
+      tagsha: 97701046da1152e5e564cdb082720b88d8e57a11
     - repo: deepin-community/pango1.0
-      tagsha: 0338f23ea0d1a14763565561c08cf203c0c712cb
+      tagsha: 102a85587c735e3d4407d256d58be5ac8f3709c6
     - repo: deepin-community/libxml2
-      tagsha: 0cace16c216e124cffbbac3ac6f58c74edb1b162
+      tagsha: 036f177f853163901de59a3a95b5518f1d81d667
     - repo: deepin-community/udisks2
-      tagsha: 9200b5afd3941b002d40da7bd0413caaaafdd638
+      tagsha: e9de364cb051896da4ce95ec125e582790c11050
     - repo: deepin-community/packagekit
-      tagsha: 4c793273847eaa25aa288128e2ed3fe669ef97f8
+      tagsha: e5090ea30ecc3009013112ea94f5c65d4539635a
     - repo: deepin-community/cryptsetup
-      tagsha: 382caa995f62c18f98878a9939b9ad047101a7a5
+      tagsha: af914ece443ce64f93a81ed2cf6fc6e74189e464
+    - repo: deepin-community/poppler
+      tagsha: 3d130830043dd1f18dd87d380c99ca4095202793
