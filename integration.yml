@@ -1,15 +1,19 @@
-# Required
-message: |
-  Integrated for v25-Release
-# Not required, now default is v25-Release
-milestone: v25-Release
-# Required
-repos: 
-  # Required
-  - repo: linuxdeepin/examplerepo
-    # Not required
-    tag: 5.11.22
-    # Not required, but need one of tag and tagsha info
-    # When use tag info, integration workflow will check repository tag and build tag version
-    # When use tagsha info, interation workflow will build tagsha version, It doesn't matter whether the tag exists.
-    tagsha: "********************************"
+message: 'Auto integrate from topic: sysdev-20261224 by @Zeno-sole to V23-Beta3'
+milestone: V23-Beta3
+repos:
+    - repo: deepin-community/sqlite3
+      tagsha: bb6618d62d04491df228cc46bed73134af19aa5c
+    - repo: deepin-community/libarchive
+      tagsha: ab2100046239de2bcfb5420b04e364f3c4387209
+    - repo: deepin-community/libnet-ssleay-perl
+      tagsha: c39fb2088faa6a51f4962f13a3ea898277dca7e5
+    - repo: deepin-community/pango1.0
+      tagsha: 0338f23ea0d1a14763565561c08cf203c0c712cb
+    - repo: deepin-community/libxml2
+      tagsha: 0cace16c216e124cffbbac3ac6f58c74edb1b162
+    - repo: deepin-community/udisks2
+      tagsha: 9200b5afd3941b002d40da7bd0413caaaafdd638
+    - repo: deepin-community/packagekit
+      tagsha: 4c793273847eaa25aa288128e2ed3fe669ef97f8
+    - repo: deepin-community/cryptsetup
+      tagsha: 382caa995f62c18f98878a9939b9ad047101a7a5
