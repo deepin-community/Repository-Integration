@@ -5,4 +5,4 @@ milestone: v25-Release
 repos:
   - repo: deepin-community/cockpit
     tagsha: 46c83a74f2c347c70d8efc887a4991bee4f27b2b
-timestamp: 1795764882532
+timestamp: 1798705966532
